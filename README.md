@@ -4,7 +4,7 @@ A complete NLP + CV project with a React frontend and Flask backend.
 
 ## Core Idea
 
-Upload a research paper PDF (text + figures) and get:
+Upload a research paper PDF (text + figures) and get-
 - concise paper summary
 - figure-level descriptions from a ViT-based model
 - question answering over paper content
